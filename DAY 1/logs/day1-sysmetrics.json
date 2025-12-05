@@ -1,0 +1,28 @@
+{
+  "timestamp": "2025-12-02T07:28:03.231Z",
+  "program": "./sysnfo.js",
+  "runtime_ms": 278,
+  "cpu_usage_mcros": {
+    "user": 4588,
+    "system": 12120
+  },
+  "resource_usage": {
+    "userCPUTime": 121274,
+    "systemCPUTime": 31070,
+    "maxRSS": 55212,
+    "sharedMemorySize": 0,
+    "unsharedDataSize": 0,
+    "unsharedStackSize": 0,
+    "minorPageFault": 6014,
+    "majorPageFault": 0,
+    "swappedOut": 0,
+    "fsRead": 0,
+    "fsWrite": 8,
+    "ipcSent": 0,
+    "ipcReceived": 0,
+    "signalsCount": 0,
+    "voluntaryContextSwitches": 78,
+    "involuntaryContextSwitches": 18
+  },
+  "notes": "CPU usage values are total microseconds consumed by the metric script AND the child process during execution time."
+}
